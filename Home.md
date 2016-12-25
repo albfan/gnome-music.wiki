@@ -1,5 +1,17 @@
 # wiki for gnome-music developers
 
+## indexing new files
+
 gnome-music read your songs on ~/Music dir. If you add new files to it index it instantly with:
 
-$ tracker index --file ~/Music
+    $ tracker index --file ~/Music
+
+## Using jhbuild
+
+inside jhbuild you don't have same resources as in your host system. e. g. gst-plugins-ugly is not part of resources installed, and it is needed to play mp3 files. A trick to play them is to symlink needed plugins:
+
+    $ ln -s /usr/lib/gstreamer-1.0/libgstmpg123.so /home/alberto/jhbuild/install/lib/gstreamer-1.0/
+
+## Debugging gnome-music
+
+It is always worth to debug with some visual helpers. Using [pudb](https://github.com/inducer/pudb) you can ease the process
