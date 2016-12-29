@@ -1,5 +1,7 @@
 # wiki for gnome-music developers
 
+First of all check https://wiki.gnome.org/Apps/Music/Roadmap for official issues to work on
+
 ## indexing new files
 
 gnome-music read your songs on ~/Music dir. If you add new files to it index it instantly with:
@@ -28,3 +30,6 @@ To check your results:
 
 Where a basic query is: [gnomemusic/query.py:209](https://github.com/albfan/gnome-music/blob/master/gnomemusic/query.py#L209)
 
+## Info for prefixes
+
+https://developer.gnome.org/ontology/unstable/index.html there you can check what `nmm` (nemopuk multimedia), `nie` (Nepomuk Information Element) stands for
