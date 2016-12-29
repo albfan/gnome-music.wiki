@@ -30,6 +30,10 @@ To check your results:
 
 Where a basic query is: [gnomemusic/query.py:209](https://github.com/albfan/gnome-music/blob/master/gnomemusic/query.py#L209)
 
-## Info for prefixes
+## Info for prefixes in sparql
 
 https://developer.gnome.org/ontology/unstable/index.html there you can check what `nmm` (nemopuk multimedia), `nie` (Nepomuk Information Element) stands for
+
+## Editing mp3 tag info
+
+There's plenty of mp3 tag editor, one of them is kid3 http://kid3.sourceforge.net
