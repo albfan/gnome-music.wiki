@@ -15,3 +15,16 @@ inside jhbuild you don't have same resources as in your host system. e. g. gst-p
 ## Debugging gnome-music
 
 It is always worth to debug with some visual helpers. Using [pudb](https://github.com/inducer/pudb) you can ease the process
+
+## Understanding tracker relation with gnome-music
+
+After your filesystem is indexed by tracker, gnome-music extracts music from XDG_MUSIC_DIR using sparql. Here is an intro to understand sparql
+
+https://www.youtube.com/watch?v=FvGndkpa4K0
+
+To check your results:
+
+    $ tracker sparql -q <query>
+
+Where a basic query is: [gnomemusic/query.py:209](https://github.com/albfan/gnome-music/blob/master/gnomemusic/query.py#L209)
+
