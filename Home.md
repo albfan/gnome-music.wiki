@@ -37,3 +37,29 @@ https://developer.gnome.org/ontology/unstable/index.html there you can check wha
 ## Editing mp3 tag info
 
 There's plenty of mp3 tag editor, one of them is kid3 http://kid3.sourceforge.net
+
+## Nasty reindexing of tracker files
+
+Stop tracker 
+
+    $ tracker daemon -k
+
+Clean all tracker db and cache
+
+    $ rm -rf ~/.cache/tracker
+    $ rm -rf ~/.config/tracker
+    $ rm -rf ~/.local/share/tracker
+
+Start tracker again
+
+    $ tracker daemon -s
+
+Watch tracker status
+
+    $ tracker daemon
+
+To check how tracker detects changes use watch option and edit file (with kid3 for example)
+
+    $ tracker daemon -w
+
+If you see output few seconds before save changes all is working as expected.
