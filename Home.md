@@ -18,6 +18,12 @@ inside jhbuild you don't have same resources as in your host system. e. g. gst-p
 
 It is always worth to debug with some visual helpers. Using [pudb](https://github.com/inducer/pudb) you can ease the process
 
+See you need to execute till line 62 (from gi.repository import GIRepository) because other way you cannot import modules from widgets (they will have missing imports)
+
+    from gi.repository import Gd, Gdk, GdkPixbuf, GLib, GObject, Gtk, Pango                                                   
+    File "/home/alberto/jhbuild/install/lib/python3.5/site-packages/gi/importer.py", line 127, in find_module
+    'introspection typelib not found' % namespace)
+
 ## Understanding tracker relation with gnome-music
 
 After your filesystem is indexed by tracker, gnome-music extracts music from XDG_MUSIC_DIR using sparql. Here is an intro to understand sparql
