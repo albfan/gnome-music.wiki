@@ -11,11 +11,11 @@
 
 ## Find something to work on
 
-First of all check https://wiki.gnome.org/Apps/Music/Roadmap for official issues to work on
+Check https://wiki.gnome.org/Apps/Music/Roadmap for official issues to work on
 
 ## indexing new files
 
-gnome-music read your songs on ~/Music dir. If you add new files to it index it instantly with:
+gnome-music read your songs on ~/Music dir. If you add new files and don't see in gnome-music index it instantly with:
 
     $ tracker index --file ~/Music
 
@@ -24,6 +24,16 @@ gnome-music read your songs on ~/Music dir. If you add new files to it index it 
 inside jhbuild you don't have same resources as in your host system. e. g. gst-plugins-ugly is not part of resources installed, and it is needed to play mp3 files. A trick to play them is to symlink needed plugins:
 
     $ ln -s /usr/lib/gstreamer-1.0/libgstmpg123.so /home/alberto/jhbuild/install/lib/gstreamer-1.0/
+
+A standard solution will be to install gst-plugins-ugly by hand. Nowadays gst version is 1.10.2 but could vary in time
+
+    $ jhbuild shell
+    $ wget https://gstreamer.freedesktop.org/src/gst-plugins-ugly/gst-plugins-ugly-1.10.2.tar.xz
+    $ tar xvfz gst-plugins-ugly-1.10.2.tar.xz
+    $ cd gst-plugins-ugly-1.10.2
+    $ ./autogen.sh --prefix $JHBUILD_PREFIX
+    $ make
+    $ make install
 
 ## Debugging gnome-music
 
