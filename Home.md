@@ -1,5 +1,16 @@
 # wiki for gnome-music developers
 
+- [Find something to work on](find-something-to-work-on)
+- [indexing new files](indexing-new-files)
+- [Using jhbuild](using-jhbuild)
+- [Debugging gnome-music](debugging-gnome-music)
+- [Understanding tracker relation with gnome-music](understanding-tracker-relation-with-gnome-music)
+- [Info for prefixes in sparql](info-for-prefixes-in-sparql)
+- [Editing mp3 tag info](editing-mp3-tag-info)
+- [Nasty reindexing of tracker files](nasty-reindexing-of-tracker-files)
+
+## Find something to work on
+
 First of all check https://wiki.gnome.org/Apps/Music/Roadmap for official issues to work on
 
 ## indexing new files
