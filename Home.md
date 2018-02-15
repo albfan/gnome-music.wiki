@@ -4,7 +4,7 @@
 - [indexing new files](#indexing-new-files)
 - [Using jhbuild](#using-jhbuild)
 - [Debugging gnome-music](#debugging-gnome-music)
-- [Indexing your music: tracker](#Indexing-your-music-tracker)
+- [Indexing your music: tracker](#indexing-your-music-tracker)
 - [tracker info: queries](#tracker-info-queries)
 - [Info for prefixes in sparql](#info-for-prefixes-in-sparql)
 - [Editing mp3 tag info](#editing-mp3-tag-info)
