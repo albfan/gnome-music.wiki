@@ -45,7 +45,23 @@ See you need to execute till line 62 (from gi.repository import GIRepository) be
     File "/home/alberto/jhbuild/install/lib/python3.5/site-packages/gi/importer.py", line 127, in find_module
     'introspection typelib not found' % namespace)
 
-## Understanding tracker relation with gnome-music
+## Indexing your music: tracker
+
+Track is an indexer. Ith collects metadata for files. Gnome music uses it to search music (only under your Music user dir).
+
+- Check your indexed files:
+
+        tracker status
+
+- Index Music folder:
+
+        tracker index --file ~/Music
+
+- Look for your indexed albums:
+
+        tracker search --music-albums
+
+## tracker relation with gnome-music
 
 After your filesystem is indexed by tracker, gnome-music extracts music from XDG_MUSIC_DIR using sparql. Here is an intro to understand sparql
 
