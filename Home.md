@@ -4,7 +4,8 @@
 - [indexing new files](#indexing-new-files)
 - [Using jhbuild](#using-jhbuild)
 - [Debugging gnome-music](#debugging-gnome-music)
-- [Understanding tracker relation with gnome-music](#understanding-tracker-relation-with-gnome-music)
+- [Indexing your music: tracker](#Indexing-your-music-tracker)
+- [tracker info: queries](#tracker-info-queries)
 - [Info for prefixes in sparql](#info-for-prefixes-in-sparql)
 - [Editing mp3 tag info](#editing-mp3-tag-info)
 - [Nasty reindexing of tracker files](#nasty-reindexing-of-tracker-files)
@@ -47,7 +48,7 @@ See you need to execute till line 62 (from gi.repository import GIRepository) be
 
 ## Indexing your music: tracker
 
-Track is an indexer. Ith collects metadata for files. Gnome music uses it to search music (only under your Music user dir).
+Track is an indexer. It collects metadata for files. Gnome music uses it to search music (only under your Music user dir). Music files needs to have metadata [id3 tags]https://en.wikipedia.org/wiki/ID3)
 
 - Check your indexed files:
 
@@ -61,7 +62,7 @@ Track is an indexer. Ith collects metadata for files. Gnome music uses it to sea
 
         tracker search --music-albums
 
-## tracker relation with gnome-music
+## tracker info: queries
 
 After your filesystem is indexed by tracker, gnome-music extracts music from XDG_MUSIC_DIR using sparql. Here is an intro to understand sparql
 
